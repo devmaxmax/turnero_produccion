@@ -20,7 +20,7 @@ $cuerpo .='APELLIDO Y NOMBRE: '.$pac.'<BR>';
 $cuerpo .='DNI: '.$dnip.'<BR>';
 $cuerpo .='PUESTO: '.$pto.'<BR><BR>';
 $cuerpo .='--------------------------------------------------------------------------------<BR>';
-$cuerpo .='SOLO SERA ATENDIDO PRESENTANDO DNI ORIGINAL CON FOTO<BR>';
+$cuerpo .='SOLO SERA ATENDIDO PRESENTANDO DNI ORIGINAL o MI ARGENTINA<BR>';
 $cuerpo .='--------------------------------------------------------------------------------<BR>';	
 include("../Includes/zMailCuerpoF.php");
 //enviar mail a paciente

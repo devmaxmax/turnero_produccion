@@ -42,7 +42,7 @@
 
                     <h3 style="font-size:18px;width: 200px;  text-align: center; margin: 0px auto;">Turnos Exámenes para Licencia de Conducir MUNICIPAL NEUQUEN</h3>
 
-                    <a href="https://turnos.meducar.com/iturnos_820" target="_blank" class="btn btn-prest3"  style="margin-top: 30px;font-size: 14px">Reservar Turno</a> 
+                    <a href="https://reservasimple.com/cmit?serviceId=16421" target="_blank" class="btn btn-prest3"  style="margin-top: 30px;font-size: 14px">Reservar Turno</a> 
 
 
             </div>

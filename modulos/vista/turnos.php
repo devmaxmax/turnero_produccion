@@ -1,6 +1,7 @@
 ﻿<section id="inicio" class="fondo_white" style="margin-top: 30px;">
     <div class="container">
-        <div class="row">
+         <div class="row" style="display: flex; flex-wrap: wrap;">
+
 
             <div class="col-lg-10 col-lg-offset-1 heading-title2 style2">
 
@@ -20,12 +21,31 @@
                     <h3 style="font-size:18px;width: 260px;    text-align: center; margin: 0px auto;">EMPRESAS<br>Turnos Exámenes Laborales de Ingreso, Periódicos y Egreso</h3>
 
                     <a href="http://cmit.com.ar/TurnosWeb/TurnosWeb.php" target="_blank" class="btn btn-prest3"  style="margin-top: 30px;font-size: 14px">Reservar Turno</a> 
-                    <div class="clearfix"></divm.ar/>
+                    <div class="clearfix"></div>
 
 
             </div>
 
             </div>
+<!-- Boton LIC MUNICIPAL -->
+
+            <div class="col-lg-6 text-center">
+
+            <div class="well-t sr-contact" style="background: #fff; text-align: center; ">              
+                
+                
+                    <img src="img/drivercard.png" style="margin: 0px 0px 21px 0px;width: 60px;">
+
+                    <h3 style="font-size:18px;width: 200px;  text-align: center; margin: 0px auto;">Turnos Exámenes para Licencia de Conducir MUNICIPAL NEUQUEN</h3>
+
+                    <a href="https://reservasimple.com/cmit?serviceId=16421" target="_blank" class="btn btn-prest3"  style="margin-top: 30px;font-size: 14px">Reservar Turno</a> 
+                    <div class="clearfix"></div>
+
+
+            </div>
+
+            </div>
+
             
 <!-- Boton LCP -->
             
@@ -52,18 +72,18 @@
 
             </div>
             
-<!-- Boton LIC MUNICIPAL -->
+<!-- Boton Devolucion -->
 
             <div class="col-lg-6 text-center">
 
             <div class="well-t sr-contact" style="background: #fff; text-align: center; ">              
                 
                 
-                    <img src="img/drivercard.png" style="margin: 0px 0px 21px 0px;width: 60px;">
+                    <img src="img/2daetapa.png" style="margin: 0px 0px 1px 0px;width: 150px;">
 
-                    <h3 style="font-size:18px;width: 200px;  text-align: center; margin: 0px auto;">Turnos Exámenes para Licencia de Conducir MUNICIPAL NEUQUEN</h3>
+                    <h3 style="font-size:18px;width: 200px;  text-align: center; margin: 0px auto;">Turnos 2da Etapa</h3><br>
 
-                    <a href="https://turnos.meducar.com/iturnos_820" target="_blank" class="btn btn-prest3"  style="margin-top: 30px;font-size: 14px">Reservar Turno</a> 
+                    <a href="https://reservasimple.com/cmit?serviceId=16429" target="_blank" class="btn btn-prest3"  style="margin-top: 30px;font-size: 14px">Reservar Turno</a> 
                     <div class="clearfix"></div>
 
 
@@ -79,9 +99,9 @@
                 
                     <img src="img/vacuna.png" style="margin: 0px 0px 21px 0px;width: 60px;">
 
-                    <h3 style="font-size:18px;width: 200px;  text-align: center; margin: 0px auto;">Turnos VACUNATORIO y DEVOLUCION 2da Etapa</h3><br>
+                    <h3 style="font-size:18px;width: 200px;  text-align: center; margin: 0px auto;">Turnos VACUNATORIO </h3><br>
 
-                    <a href="https://turnos.meducar.com/iturnos_820" target="_blank" class="btn btn-prest3"  style="margin-top: 30px;font-size: 14px">Reservar Turno</a> 
+                    <a href="https://reservasimple.com/cmit?serviceId=16481" target="_blank" class="btn btn-prest3"  style="margin-top: 30px;font-size: 14px">Reservar Turno</a> 
                     <div class="clearfix"></div>
 
 

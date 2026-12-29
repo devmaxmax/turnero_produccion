@@ -46,7 +46,7 @@ if(mysql_num_rows($rs)!=0){
                     </div>
 
                     <div class="col-md-5 col-xs-12 alinea2">
-                        <a href="https://panel.meducar.com/ingresar?lng=esp" class="btn btn-prest" style="margin-top: 10px; color:#fff">Solicitar Turno</a>
+                        <a href="https://panel.reservasimple.com/" class="btn btn-prest" style="margin-top: 10px; color:#fff">Solicitar Turno</a>
                     </div>
 
                     <div class="clearfix"></div>                                   
@@ -71,23 +71,7 @@ if(mysql_num_rows($rs)!=0){
 
                 </div>
             </div>
-            <div class="col-lg-6 col-md-12 text-center">
-                <div class="center-banner3 sr-contact">  
 
-                    <div class="col-md-7 col-xs-12 alinea">
-                        <h3 style="margin-top: 15px; font-size: 18px;">
-                            ITURNOS_FUERA DE USO
-                        </h3>
-                    </div>
-
-                    <div class="col-md-5 col-xs-12 alinea2">
-                        <a href="https://prestadores.iturnos.com/login" class="btn btn-prest" style="margin-top: 10px; color:#fff">iTurnos</a>
-                    </div>
-
-                    <div class="clearfix"></div>                                   
-
-                </div>
-            </div>
             
         </div>
     </div>

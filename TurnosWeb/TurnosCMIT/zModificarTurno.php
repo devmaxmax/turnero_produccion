@@ -66,7 +66,7 @@ if (isset($_POST['CmdAceptar'])){
 				$cuerpo .='--------------------------------------------------------------------------------<BR>';	
 				include("../Includes/zMailCliente.php");		
 				$cuerpo .='--------------------------------------------------------------------------------<BR>';
-				$cuerpo .='SOLO SERA ATENDIDO PRESENTANDO DNI ORIGINAL CON FOTO<BR>';
+				$cuerpo .='SOLO SERA ATENDIDO PRESENTANDO DNI ORIGINAL o MI ARGENTINA<BR>';
 				$cuerpo .='--------------------------------------------------------------------------------<BR><BR>';	
 				$cuerpo .='<I>'.$cond.'</I><BR>';		
 				include("../Includes/zMailCuerpoF.php");		

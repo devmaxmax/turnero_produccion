@@ -200,9 +200,9 @@ function GLO_PDFTurno($pdf,$idturno,$nivelarbol,$conn){/*constancia turno */
 	$pdf->Cell(0,5,'JUAN B JUSTO Nro. 825 de '.$lugaruu,0,0,'L');
 
 	//aviso
-	$pdf->Line(20,175,128,175);
-	$pdf->SetXY(20,178);$pdf->Cell(0,5,'PRESENTAR DNI ORIGINAL CON FOTO',0,0,'L');
-	$pdf->Line(20,185,128,185);
+	$pdf->Line(20,175,152,175);
+	$pdf->SetXY(20,178);$pdf->Cell(0,5,'PRESENTAR DNI ORIGINAL Y ANUNCIARSE EN TOTEM',0,0,'L');
+	$pdf->Line(20,185,152,185);
 	//sello
 	$pdf->SetFont('Arial','',14);
 	$pdf->SetXY(20,210);$pdf->Cell(0,5,''.$lugaruuu,0,0,'L');

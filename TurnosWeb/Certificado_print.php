@@ -134,7 +134,7 @@ include("Includes/rFechas.php");
             <div class="row">
               <div class="col-xs-12">
                 <p class="lead1">Presentarse en nuestros consultorios ubicados en: Juan B. Justo Nro. 825 de Neuquén Capital.
-                <p class="lead1"><b>D.N.I. ORIGINAL CON FOTO OBLIGATORIO</b></p>
+                <p class="lead1"><b>D.N.I. ORIGINAL - OBLIGATORIO</b></p>
               </div>
             </div>
 

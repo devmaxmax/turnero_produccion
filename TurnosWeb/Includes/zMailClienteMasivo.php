@@ -27,7 +27,7 @@ if($u!='' and $u!='ngrunmann@gmail.com'){
 	$cuerpo .='OBSERVACIONES: '.$obs.'<BR><BR>';
 	$cuerpo .='TURNOS:<BR>'.$detmail.'<BR><BR>';
 	$cuerpo .='--------------------------------------------------------------------------------<BR>';
-	$cuerpo .='SOLO SERAN ATENDIDOS PRESENTANDO DNI ORIGINAL CON FOTO<BR>';
+	$cuerpo .='SOLO SERAN ATENDIDOS PRESENTANDO DNI ORIGINAL o MI ARGENTINA<BR>';
 	$cuerpo .='--------------------------------------------------------------------------------<BR><BR>';	
 	$cuerpo .='<I>'.$cond.'</I>';
 	include("../Includes/zMailCuerpoF.php");		
